@@ -94,6 +94,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 | Plugin | Description | Use Cases | Tags |
 |---|---|---|---|
 | **Figma** | Figma workflows for implementing designs in code and generating design system rules. | Design-to-code, component mapping, UI workflows | `Figma` `UI/UX` `Frontend` |
+| **[Kite](https://github.com/kitedotnew/kite-agent-plugins)** | Codex plugin, skill and hosted MCP server for Kite (kite.new), a collaborative design canvas where Codex creates and edits real frames, text, components and auto layout in the file your team edits. | UI design from prompts, editing shared design files, copying frames as HTML/React/Tailwind | `MCP` `Design` `UI/UX` `Skill` |
 
 ---
 
