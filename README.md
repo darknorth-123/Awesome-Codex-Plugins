@@ -51,6 +51,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 |---|---|---|---|
 | **Context7 MCP** | Feeds up-to-date documentation and code examples into AI models for better code generation. | Documentation access, framework-aware coding, code generation | `MCP` `Documentation` `AI` |
 | **Hugging Face Plugin** | Integrates Hugging Face models and workflows into Codex. | AI experimentation, ML workflows, model integration | `AI` `ML` `HuggingFace` |
+| **[Free LLM API Hub MCP](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** | Read-only MCP server that lets Codex search a dated dataset of LLM APIs with free tiers or trial credits and read each provider's limits and source docs. | Choosing a no-card provider for a prototype, checking a provider's current free limits, generating an OpenAI SDK config | `MCP` `AI` `Codex` |
 
 ---
 
