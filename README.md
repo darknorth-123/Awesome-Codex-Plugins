@@ -120,6 +120,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 | **[RunAPI MCP](https://github.com/runapi-ai/mcp)** | MCP server for running image, video, music/audio, and model API tasks through RunAPI. | Media generation, model API workflows, Codex integrations | `MCP` `AI` `Media` `Integrations` |
 | **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** | Local-first TypeScript CLI, MCP toolkit, and agent skills for editable video composition. | Agent-driven video planning, editing, generation, and rendering | `Codex` `CLI` `MCP` `Video` |
 | **[CurlShot MCP](https://github.com/SergiuPogor/curlshot-mcp)** | Hosted MCP server and agent skill that let Codex take screenshots, PDFs, or scrolling videos of web pages through the CurlShot API. | Checking rendered pages, full-page and mobile captures, HTML or Markdown to PDF | `MCP` `Skill` `Screenshots` `Integrations` |
+| **[Firecrawl](https://github.com/firecrawl/firecrawl-codex-plugin)** | Firecrawl is a data connector that gives AI agents the live web and [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) through one API. | Web search, page scraping and site crawling from Codex, data providers through Firecrawl Alexandria, [Firecrawl MCP server](https://github.com/firecrawl/firecrawl-mcp-server) for MCP clients | `Codex` `Skill` `MCP` `Web Search` `Scraping` |
 
 ---
 
