@@ -65,6 +65,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 | **dotnet-artisan** | Comprehensive .NET development plugin with specialist workflows and agents. | ASP.NET, EF Core, Blazor, MAUI, DevOps | `DotNet` `CSharp` `Developer Tools` |
 | **[BEAI Harness for Codex](https://github.com/nbeai/beai-harness-for-codex)** | Public-candidate Codex workflow harness for planning, evidence generation, recovery, field-readiness simulation, and release gates. | Review-first Codex workflows, verification evidence, plugin setup checks, readiness and closeout gates | `Codex` `Workflow` `Verification` |
 | **[Agent QA](https://github.com/vostride/agent-qa)** | Source-available QA tool for natural-language web/mobile tests with persistent memory, selector self-healing, and retained failure evidence. | Codex QA skills, regression testing, result triage, MCP workflows | `Codex` `QA` `MCP` `Source Available` |
+| **[NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp)** | Local Codex plugin for measuring AI responses and retrieving observations via the NeoMundi API. | AI evaluation and operational review with a NeoMundi API key | `Codex` `MCP` `Observability` |
 
 ---
 
