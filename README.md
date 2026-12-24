@@ -105,6 +105,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 | **[AccInt](https://github.com/maxbaluev/accreted-intelligence)** | Local-first MCP Work Model for Codex and coding agents with scored retrieval, commitments, and outcome-based credit. | Agent memory, cross-session learning, accountable autonomous workflows | `MCP` `Memory` `Codex` |
 | **[Tree Ring Memory](https://github.com/TerminallyLazy/tree-ring-memory-codex-plugin)** | Codex plugin wrapper for local-first agent memory lifecycle guidance. | Recall, evidence-backed lessons, privacy-safe memory capture, audit, consolidation, forgetting | `Memory` `Context` `Codex` |
 | **[Hyperconsciousness](https://github.com/louis030195/hyperconsciousness)** | Developer-alpha encrypted, append-only knowledge store with MCP access and a Codex skill; build from source. | Persistent knowledge retrieval through scoped, expiring grants | `MCP` `Memory` `Codex` |
+| **[Context Ring](https://github.com/nightlynixed/codex-context-ring)** | Shows free and used tokens in the current thread using the latest local Codex measurement. | Check available space before adding a large log or diff | `Context` `MCP` `Codex` |
 
 ---
 
