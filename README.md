@@ -50,6 +50,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 | Plugin | Description | Use Cases | Tags |
 |---|---|---|---|
 | **Context7 MCP** | Feeds up-to-date documentation and code examples into AI models for better code generation. | Documentation access, framework-aware coding, code generation | `MCP` `Documentation` `AI` |
+| **Leadsets MCP** | B2B contact and company data remote MCP server for AI agents — search 250M+ people & 80M+ companies, enrich records, and verify work emails. | B2B prospecting, lead enrichment, email verification, hiring signals | `MCP` `Sales` `Data` |
 | **Hugging Face Plugin** | Integrates Hugging Face models and workflows into Codex. | AI experimentation, ML workflows, model integration | `AI` `ML` `HuggingFace` |
 
 ---
