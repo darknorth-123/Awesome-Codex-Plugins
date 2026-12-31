@@ -112,6 +112,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 
 | Plugin | Description | Use Cases | Tags |
 |---|---|---|---|
+| **[DeedArc MCP Server](https://deedarc.com/mcp/)** | Hosted MCP server for UK bridging finance with 20 tools for guest quotes and scenario calculations plus authenticated borrower and lender casework. | Indicative quotes, loan scenarios, evidence checks, deal questions and lender proposals | `MCP` `FinTech` `Finance` |
 | **[BulkPublish MCP](https://github.com/azeemkafridi/bulkpublish-api)** | Approval-gated multi-channel social scheduling and publishing for Codex and other AI agents through BulkPublish's API and hosted MCP. | Social publishing, content approval, campaign distribution | `MCP` `Social Media` `Publishing` |
 | **[Taisly Agent Kit](https://github.com/taisly/agent)** | Publish short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook from Codex through Taisly. | Social video publishing, launch clips, creator workflows | `MCP` `Social Media` `Video Publishing` |
 | **Composio** | Connects OpenAI Codex to thousands of apps and APIs through MCP servers. | Autonomous workflows, integrations, automation | `MCP` `Automation` `Integrations` |
