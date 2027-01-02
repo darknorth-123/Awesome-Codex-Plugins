@@ -51,6 +51,7 @@ Inspired by the growing ecosystem around AI-powered development workflows, this 
 |---|---|---|---|
 | **Context7 MCP** | Feeds up-to-date documentation and code examples into AI models for better code generation. | Documentation access, framework-aware coding, code generation | `MCP` `Documentation` `AI` |
 | **Hugging Face Plugin** | Integrates Hugging Face models and workflows into Codex. | AI experimentation, ML workflows, model integration | `AI` `ML` `HuggingFace` |
+| **[Infron](https://github.com/InfronAI/infron-codex-plugin)** | Adds four skills for writing and debugging Infron API integrations without switching the model Codex uses. | Choosing a chat or embedding model, polling media jobs, adding web search | `AI` `API` `Skills` |
 
 ---
 
